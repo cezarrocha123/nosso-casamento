@@ -169,6 +169,7 @@
     $("#pixTitulo").textContent = nome;
     $("#pixValor").textContent = brl(valor);
     $("#pixCodigo").value = codigo;
+    $("#pixModalChave").textContent = C.pix.chave;
     if (window.qrcode) {
       const qr = qrcode(0, "M"); qr.addData(codigo); qr.make();
       $("#pixQR").innerHTML = qr.createSvgTag({ cellSize: 5, margin: 2, scalable: true });
