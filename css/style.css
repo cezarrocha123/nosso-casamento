@@ -134,12 +134,6 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); out
 .gift-livre { margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; text-align: left; flex-wrap: wrap; }
 .livre-form { display: flex; align-items: center; gap: 10px; }
 .livre-form input { width: 140px; }
-.pix-direto { margin: 8px 0 32px; display: flex; align-items: center; gap: 28px; text-align: left; }
-.pix-direto-qr { flex: 0 0 200px; width: 200px; margin: 0; }
-.pix-direto-info { flex: 1; }
-.pix-direto .copia input { font-size: .95rem; }
-.pix-direto-info p { color: var(--suave); }
-.pix-chave-rotulo { margin-top: 14px; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--dourado) !important; font-weight: 600; }
 
 /* Mural */
 .mural { margin-top: 30px; display: grid; gap: 14px; text-align: left; }
@@ -198,6 +192,4 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); out
   .gift h4 { font-size: 1.05rem; }
   .gift-livre { flex-direction: column; align-items: stretch; text-align: center; }
   .livre-form { justify-content: center; }
-  .pix-direto { flex-direction: column; text-align: center; }
-  .pix-direto .copia input { font-size: .82rem; padding-left: 10px; padding-right: 10px; }
 }

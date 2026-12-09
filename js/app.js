@@ -148,20 +148,6 @@
     if (v > 0) abrirPix("Presente com valor livre", v);
   });
 
-  /* PIX direto: chave + QR sem valor fixo */
-  $("#pixChave").value = C.pix.chave;
-  if (window.qrcode) {
-    const qd = qrcode(0, "M");
-    qd.addData(gerarPix({ chave: C.pix.chave, nome: C.pix.nomeRecebedor, cidade: C.pix.cidade, txid: "CASAMENTO" }));
-    qd.make();
-    $("#pixDiretoQR").innerHTML = qd.createSvgTag({ cellSize: 5, margin: 2, scalable: true });
-  }
-  $("#copiarChave").onclick = async () => {
-    const inp = $("#pixChave");
-    try { await navigator.clipboard.writeText(inp.value); } catch { inp.select(); document.execCommand("copy"); }
-    $("#copiarChave").textContent = "Copiado!"; setTimeout(() => ($("#copiarChave").textContent = "Copiar"), 2000);
-  };
-
   let presenteAtual = null;
   function abrirPix(nome, valor) {
     presenteAtual = { presente: nome, valor };
