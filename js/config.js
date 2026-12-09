@@ -53,8 +53,8 @@ window.CONFIG = {
 
   /* ---------- PIX (presentes caem direto na sua conta, sem taxa) ---------- */
   pix: {
-    chave: "seu-email@exemplo.com",   // CPF, e-mail, telefone (+5584...) ou chave aleatória
-    nomeRecebedor: "NOME SOBRENOME",  // como aparece no banco (até 25 letras)
+    chave: "lirielandrade1@gmail.com",   // CPF, e-mail, telefone (+5584...) ou chave aleatória
+    nomeRecebedor: "LIRIEL ANDRADE",  // como aparece no banco (até 25 letras)
     cidade: "NATAL",
   },
 
