@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=15">
+  <link rel="stylesheet" href="css/style.css?v=16">
 </head>
 <body>
 
@@ -100,17 +100,6 @@
     <p class="eyebrow">Com carinho</p>
     <h2>Lista de presentes</h2>
     <p class="lead">Escolha um presente e pague via PIX. O valor cai direto para os noivos.</p>
-    <div class="gifts" id="gifts"></div>
-    <div class="gift-livre card">
-      <div>
-        <h3>Prefere escolher o valor?</h3>
-        <p>Mande qualquer quantia via PIX.</p>
-      </div>
-      <form id="formLivre" class="livre-form">
-        <span>R$</span><input type="number" min="1" step="0.01" id="valorLivre" placeholder="100,00" required>
-        <button class="btn" type="submit">Presentear</button>
-      </form>
-    </div>
     <div class="pix-direto card">
       <div class="pix-direto-qr qr" id="pixDiretoQR"></div>
       <div class="pix-direto-info">
@@ -122,6 +111,17 @@
           <button class="btn btn-sm" id="copiarChave" type="button">Copiar</button>
         </div>
       </div>
+    </div>
+    <div class="gifts" id="gifts"></div>
+    <div class="gift-livre card">
+      <div>
+        <h3>Prefere escolher o valor?</h3>
+        <p>Mande qualquer quantia via PIX.</p>
+      </div>
+      <form id="formLivre" class="livre-form">
+        <span>R$</span><input type="number" min="1" step="0.01" id="valorLivre" placeholder="100,00" required>
+        <button class="btn" type="submit">Presentear</button>
+      </form>
     </div>
   </div>
 </section>
@@ -171,8 +171,8 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
-<script src="js/config.js?v=15"></script>
-<script src="js/pix.js?v=15"></script>
-<script src="js/app.js?v=15"></script>
+<script src="js/config.js?v=16"></script>
+<script src="js/pix.js?v=16"></script>
+<script src="js/app.js?v=16"></script>
 </body>
 </html>

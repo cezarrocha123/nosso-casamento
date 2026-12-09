@@ -134,7 +134,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); out
 .gift-livre { margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; text-align: left; flex-wrap: wrap; }
 .livre-form { display: flex; align-items: center; gap: 10px; }
 .livre-form input { width: 140px; }
-.pix-direto { margin-top: 28px; display: flex; align-items: center; gap: 28px; text-align: left; }
+.pix-direto { margin: 8px 0 32px; display: flex; align-items: center; gap: 28px; text-align: left; }
 .pix-direto-qr { flex: 0 0 200px; width: 200px; margin: 0; }
 .pix-direto-info { flex: 1; }
 .pix-direto .copia input { font-size: .95rem; }
