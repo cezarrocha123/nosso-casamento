@@ -59,13 +59,13 @@ window.CONFIG = {
   },
 
   presentes: [
-    { nome: "Jantar romântico na lua de mel", valor: 250 },
-    { nome: "Passeio de barco", valor: 400 },
-    { nome: "Jogo de panelas", valor: 350 },
-    { nome: "Cafeteira", valor: 280 },
-    { nome: "Jogo de cama", valor: 200 },
-    { nome: "Ajuda com a passagem", valor: 600 },
-    { nome: "Cota de lua de mel", valor: 150 },
-    { nome: "Aspirador robô", valor: 900 },
+    { nome: "Aquisição do imóvel", valor: 1000, emoji: "🏡", descricao: "Estamos somando esforços para realizar o sonho do nosso primeiro lar." },
+    { nome: "Almoço garantido em casa", valor: 100, emoji: "🍲", descricao: "Para abastecer a despensa e garantir panelas cheias nas primeiras semanas de casados!" },
+    { nome: "Patrocine um jantar sem lavar louça", valor: 150, emoji: "🍷", descricao: "Para bancar aquele merecido jantar e nos livrar da pia cheia no fim de semana." },
+    { nome: "Corte de cabelo do noivo", valor: 40, emoji: "💈", descricao: "Para o noivo chegar alinhado no grande dia!" },
+    { nome: "Lua de mel", valor: 500, emoji: "🏝️", descricao: "Uma ajudinha para aproveitarmos ao máximo a nossa primeira viagem como casados!" },
+    { nome: "Cota para sobreviver ao primeiro mês", valor: 200, emoji: "🐷", descricao: "Aquela ajudinha abençoada para darmos conta dos primeiros boletos e imprevistos da vida a dois." },
+    { nome: "Remédio Naramig para a Liriel", valor: 60, emoji: "💊", descricao: "Para a Liriel aproveitar a festa e a lua de mel sem enxaqueca!" },
+    { nome: "Bezerro", valor: 2500, emoji: "🐄", descricao: "Uma ajudinha no valor equivalente ao de um bezerro." },
   ],
 };

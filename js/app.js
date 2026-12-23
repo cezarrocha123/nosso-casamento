@@ -133,8 +133,9 @@
   const icone = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4 9 8 12 8zm0 0s2-5 4.5-4S15 8 12 8z"/></svg>`;
   $("#gifts").innerHTML = C.presentes.map((p, i) => `
     <div class="gift card">
-      <div class="gift-img">${p.imagem ? `<img src="${esc(p.imagem)}" alt="">` : icone}</div>
+      <div class="gift-img">${p.imagem ? `<img src="${esc(p.imagem)}" alt="">` : p.emoji ? `<span class="gift-emoji">${p.emoji}</span>` : icone}</div>
       <h4>${esc(p.nome)}</h4>
+      ${p.descricao ? `<p class="gift-desc">${esc(p.descricao)}</p>` : ""}
       <p class="gift-valor">${brl(p.valor)}</p>
       <button class="btn btn-sm" data-i="${i}">Presentear</button>
     </div>`).join("");
