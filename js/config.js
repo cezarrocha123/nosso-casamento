@@ -45,7 +45,7 @@ window.CONFIG = {
   ],
 
   // Prazo para confirmar presença (texto livre)
-  prazoRSVP: "15 de abril de 2027",
+  prazoRSVP: "31 de março de 2027",
   maxAcompanhantes: 4,
 
   // URL do Google Apps Script (veja o README). Sem ela, o formulário fica em modo de teste.
