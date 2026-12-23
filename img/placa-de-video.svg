@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2fa"/>
+      <stop offset="1" stop-color="#dfe6f5"/>
+    </linearGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f4658"/>
+      <stop offset="1" stop-color="#23283a"/>
+    </linearGradient>
+    <radialGradient id="fan" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#1a1e2b"/>
+      <stop offset="1" stop-color="#2e3446"/>
+    </radialGradient>
+    <g id="helice">
+      <circle r="44" fill="url(#fan)" stroke="#b8975a" stroke-width="2.5"/>
+      <g fill="#565e76">
+        <path id="pa" d="M0 -8 C 14 -40, 34 -34, 38 -18 C 24 -20, 12 -14, 0 -8 Z"/>
+        <use href="#pa" transform="rotate(51.4)"/>
+        <use href="#pa" transform="rotate(102.8)"/>
+        <use href="#pa" transform="rotate(154.2)"/>
+        <use href="#pa" transform="rotate(205.6)"/>
+        <use href="#pa" transform="rotate(257)"/>
+        <use href="#pa" transform="rotate(308.4)"/>
+      </g>
+      <circle r="12" fill="#b8975a"/>
+      <circle r="5" fill="#23283a"/>
+    </g>
+  </defs>
+  <rect width="400" height="300" fill="url(#fundo)"/>
+  <ellipse cx="200" cy="232" rx="160" ry="10" fill="#3a4c75" opacity=".12"/>
+  <!-- suporte metálico -->
+  <rect x="34" y="78" width="16" height="150" rx="2" fill="#c9ced9"/>
+  <rect x="38" y="96" width="8" height="22" rx="2" fill="#9aa1b1"/>
+  <rect x="38" y="128" width="8" height="22" rx="2" fill="#9aa1b1"/>
+  <rect x="38" y="160" width="8" height="22" rx="2" fill="#9aa1b1"/>
+  <!-- placa (PCB) e contatos -->
+  <rect x="50" y="200" width="320" height="16" rx="2" fill="#2d6a4f"/>
+  <rect x="120" y="216" width="150" height="12" fill="#b8975a"/>
+  <g stroke="#8f7240" stroke-width="2">
+    <path d="M130 216v12M142 216v12M154 216v12M166 216v12M178 216v12M190 216v12M202 216v12M214 216v12M226 216v12M238 216v12M250 216v12M262 216v12"/>
+  </g>
+  <!-- corpo / cooler -->
+  <rect x="50" y="84" width="320" height="120" rx="14" fill="url(#corpo)"/>
+  <path d="M64 96 H356" stroke="#92a8d8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M64 192 H356" stroke="#92a8d8" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  <use href="#helice" transform="translate(140 144)"/>
+  <use href="#helice" transform="translate(280 144)"/>
+  <!-- luz -->
+  <rect x="188" y="104" width="24" height="80" rx="4" fill="#2a3042"/>
+  <rect x="196" y="112" width="8" height="64" rx="4" fill="#92a8d8"/>
+</svg>
