@@ -66,6 +66,6 @@ window.CONFIG = {
     { nome: "Lua de mel", valor: 500, emoji: "🏝️", descricao: "Uma ajudinha para aproveitarmos ao máximo a nossa primeira viagem como casados!" },
     { nome: "Cota para sobreviver ao primeiro mês", valor: 200, emoji: "🐷", descricao: "Aquela ajudinha abençoada para darmos conta dos primeiros boletos e imprevistos da vida a dois." },
     { nome: "Remédio Naramig para a Liriel", valor: 60, emoji: "💊", descricao: "Para a Liriel aproveitar a festa e a lua de mel sem enxaqueca!" },
-    { nome: "Bezerro", valor: 2500, emoji: "🐄", descricao: "Uma ajudinha no valor equivalente ao de um bezerro." },
+    { nome: "Placa de vídeo para o Cezar", valor: 2500, emoji: "🎮", descricao: "Para o Cezar poder jogar depois do casamento!" },
   ],
 };
