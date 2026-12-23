@@ -123,6 +123,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); out
 .btn-wpp:hover { background: #1e8a4c; border-color: #1e8a4c; }
 
 /* Presentes */
+.lista-loja { margin: 0 0 32px; }
 .gifts { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
 .gift { padding: 24px 18px; display: flex; flex-direction: column; align-items: center; gap: 8px; transition: .25s; }
 .gift:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(52,69,107,.12); }
