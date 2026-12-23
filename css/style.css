@@ -71,7 +71,6 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 5vw, 
 h2::after { content: "✦"; display: block; width: 150px; margin: 10px auto 0; color: var(--dourado); font-size: .75rem; line-height: 14px;
   background: linear-gradient(var(--dourado), var(--dourado)) left center/58px 1px no-repeat, linear-gradient(var(--dourado), var(--dourado)) right center/58px 1px no-repeat; }
 .section { position: relative; }
-#historia::before, #rsvp::before { content: ""; position: absolute; width: 150px; aspect-ratio: 2/3; background: url("../img/eucalipto.svg") center/contain no-repeat; opacity: .55; top: 30px; left: 4vw; transform: rotate(-20deg); pointer-events: none; }
 #rsvp::before { left: auto; right: 4vw; transform: scaleX(-1) rotate(-20deg); }
 h3 { font-family: var(--caps); font-weight: 500; font-size: 1.15rem; letter-spacing: .14em; text-transform: uppercase; color: var(--verde-esc); }
 .lead { color: var(--suave); font-size: 1.02rem; margin-bottom: 30px; }
