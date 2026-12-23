@@ -5,7 +5,7 @@ window.CONFIG = {
   noivo1: "Cezar",
   noivo2: "Liriel",
   // Data e hora da cerimônia no horário de Natal (o -03:00 no fim é o fuso; não apague)
-  data: "2027-11-06T16:00-03:00",
+  data: "2027-11-06T11:00-03:00",
   cidade: "Natal / RN",
   // Duração do evento na agenda dos convidados (horas, contando cerimônia + festa)
   duracaoHoras: 7,
@@ -24,14 +24,14 @@ window.CONFIG = {
 
   cerimonia: {
     nome: "Paróquia São Francisco de Assis",
-    horario: "16h00",
+    horario: "11h00",
     endereco: "R. Maracanã, s/n — Pitimbu, Natal/RN",
     // Busca usada nos botões de Google Maps e Waze
     mapa: "Paróquia São Francisco de Assis, R. Maracanã, Pitimbu, Natal - RN",
   },
   festa: {
     nome: "Espaço de Eventos Exemplo",
-    horario: "18h00",
+    horario: "13h00",
     endereco: "Av. Exemplo, 456 — Bairro, Natal/RN",
   },
 
