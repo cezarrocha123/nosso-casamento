@@ -107,7 +107,10 @@ function montarTexto(c, total) {
     `Nome: ${c.nome}`,
     `Vai ao casamento? ${c.presenca === "Sim" ? "Sim ✅" : "Não ❌"}`,
   ];
-  if (c.presenca === "Sim") linhas.push(`Acompanhantes: ${c.acompanhantes}`);
+  if (c.presenca === "Sim") {
+    linhas.push(`Acompanhantes: ${c.acompanhantes}`);
+    if (c.nomesAcompanhantes) linhas.push(`Nomes: ${c.nomesAcompanhantes}`);
+  }
   linhas.push("", `Total confirmado até agora: ${total} pessoa(s)`);
   return linhas.join("\n");
 }

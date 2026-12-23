@@ -25,7 +25,7 @@ const TOKEN_ROBO = "COLE_O_TOKEN_DO_ROBO";
 const PLANILHA_ID = "";
 
 const ABAS = {
-  rsvp:     ["Data", "Nome", "Presença", "Acompanhantes", "Total de pessoas", "Avisado no WhatsApp"],
+  rsvp:     ["Data", "Nome", "Presença", "Acompanhantes", "Total de pessoas", "Avisado no WhatsApp", "Nomes dos acompanhantes"],
   recado:   ["Data", "Nome", "Recado", "Aprovado"],
   presente: ["Data", "Nome", "Presente", "Valor", "Mensagem"],
 };
@@ -72,6 +72,7 @@ function textoRSVP_(d) {
   ];
   if (d.presenca === "Sim") {
     linhas.push("Acompanhantes: " + (Number(d.acompanhantes) || 0));
+    if (d.nomesAcompanhantes) linhas.push("Nomes: " + d.nomesAcompanhantes);
   }
   // Total de confirmados até agora
   try {
@@ -92,7 +93,8 @@ function doPost(e) {
     const agora = new Date();
     if (d.tipo === "rsvp") {
       const acomp = d.presenca === "Sim" ? (Number(d.acompanhantes) || 0) : 0;
-      aba_("rsvp").appendRow([agora, limpa_(d.nome, 120), limpa_(d.presenca, 5), acomp, d.presenca === "Sim" ? 1 + acomp : 0]);
+      aba_("rsvp").appendRow([agora, limpa_(d.nome, 120), limpa_(d.presenca, 5), acomp, d.presenca === "Sim" ? 1 + acomp : 0, "",
+        d.presenca === "Sim" ? limpa_(d.nomesAcompanhantes, 500) : ""]);
       aviso = textoRSVP_(d);
     } else if (d.tipo === "recado") {
       aba_("recado").appendRow([agora, limpa_(d.nome, 80), limpa_(d.mensagem, 600), "SIM"]);
@@ -135,7 +137,7 @@ function doGet(e) {
     for (let i = 1; i < valores.length; i++) {
       const r = valores[i];
       if (!r[1] || r[5]) continue; // sem nome ou já avisado
-      pendentes.push({ linha: i + 1, nome: r[1], presenca: r[2], acompanhantes: Number(r[3]) || 0 });
+      pendentes.push({ linha: i + 1, nome: r[1], presenca: r[2], acompanhantes: Number(r[3]) || 0, nomesAcompanhantes: r[6] || "" });
     }
     return json_({ ok: true, total: totalPessoas_(), pendentes: pendentes });
   }

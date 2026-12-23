@@ -104,18 +104,33 @@
   }
 
   /* ---------- RSVP (simples: nome + vai/não vai + acompanhantes) ---------- */
-  const sel = $("#selAcomp");
-  for (let i = 0; i <= C.maxAcompanhantes; i++) sel.innerHTML += `<option value="${i}">${i === 0 ? "Só eu" : "+ " + i}</option>`;
   const fR = $("#formRSVP");
+  const boxNomes = $("#nomesAcomp"), btnMais = $("#maisAcomp");
+  const vaiLevar = () => fR.presenca.value !== "Não" && fR.levaAcomp.value === "Sim";
+  function addCampo(valor = "") {
+    const n = boxNomes.children.length + 1;
+    boxNomes.insertAdjacentHTML("beforeend",
+      `<label>Nome do ${n > 1 ? n + "º " : ""}acompanhante*<input class="nome-acomp" required placeholder="Nome e sobrenome" value="${esc(valor)}"></label>`);
+  }
+  function atualizarAcomp() {
+    if (vaiLevar()) { if (!boxNomes.children.length) addCampo(); }
+    else boxNomes.innerHTML = "";
+    btnMais.hidden = !vaiLevar() || boxNomes.children.length >= C.maxAcompanhantes;
+  }
+  btnMais.onclick = () => { addCampo(); atualizarAcomp(); boxNomes.lastElementChild.querySelector("input").focus(); };
   fR.addEventListener("change", () => {
     $("#extrasSim").style.display = fR.presenca.value === "Não" ? "none" : "";
+    atualizarAcomp();
   });
   fR.addEventListener("submit", async (e) => {
     e.preventDefault();
     const st = $("#statusRSVP");
-    if (!fR.checkValidity()) { st.textContent = "Preencha seu nome e diga se vai."; st.className = "form-status erro"; return; }
+    if (!fR.checkValidity()) { st.textContent = "Preencha seu nome, diga se vai e o nome do acompanhante."; st.className = "form-status erro"; return; }
     const d = dadosForm(fR);
-    if (d.presenca === "Não") d.acompanhantes = 0;
+    const nomes = [...boxNomes.querySelectorAll("input")].map((i) => i.value.trim()).filter(Boolean);
+    delete d.levaAcomp;
+    d.acompanhantes = d.presenca === "Sim" ? nomes.length : 0;
+    d.nomesAcompanhantes = d.presenca === "Sim" ? nomes.join(", ") : "";
     const btn = fR.querySelector("button[type=submit]");
     btn.disabled = true; btn.textContent = "Enviando…";
     if (await enviar("rsvp", d, st)) {

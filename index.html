@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=22">
+  <link rel="stylesheet" href="css/style.css?v=23">
 </head>
 <body>
 
@@ -87,7 +87,13 @@
         <label class="pill"><input type="radio" name="presenca" value="Não"> <span>Infelizmente não poderei</span></label>
       </fieldset>
       <div id="extrasSim">
-        <label>Quantos acompanhantes?<select name="acompanhantes" id="selAcomp"></select></label>
+        <fieldset class="radios">
+          <legend>Vai levar acompanhante?</legend>
+          <label class="pill"><input type="radio" name="levaAcomp" value="Sim"> <span>Sim</span></label>
+          <label class="pill"><input type="radio" name="levaAcomp" value="Não" checked> <span>Não, vou só</span></label>
+        </fieldset>
+        <div id="nomesAcomp" class="nomes-acomp"></div>
+        <button type="button" class="link-mais" id="maisAcomp" hidden>+ Adicionar outro acompanhante</button>
       </div>
       <button class="btn" type="submit">Confirmar presença</button>
       <p class="form-status" id="statusRSVP"></p>
@@ -161,8 +167,8 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
-<script src="js/config.js?v=22"></script>
-<script src="js/pix.js?v=22"></script>
-<script src="js/app.js?v=22"></script>
+<script src="js/config.js?v=23"></script>
+<script src="js/pix.js?v=23"></script>
+<script src="js/app.js?v=23"></script>
 </body>
 </html>

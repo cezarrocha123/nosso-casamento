@@ -105,6 +105,9 @@ input, select, textarea { font: 400 1rem var(--sans); color: var(--texto); paddi
 input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); outline-offset: 1px; background: #fff; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 #extrasSim { display: grid; gap: 18px; }
+.nomes-acomp { display: grid; gap: 14px; }
+.nomes-acomp:empty { display: none; }
+.link-mais { justify-self: start; background: none; border: 0; padding: 0; color: var(--verde-esc); font: 500 .85rem var(--sans); text-decoration: underline; cursor: pointer; }
 .radios { border: 0; display: flex; gap: 12px; flex-wrap: wrap; }
 .radios legend { font-size: .78rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--verde-esc); margin-bottom: 8px; }
 .pill { display: flex !important; text-transform: none !important; letter-spacing: 0 !important; cursor: pointer; }
